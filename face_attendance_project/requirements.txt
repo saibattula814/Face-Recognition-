@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+opencv-python-headless
+deepface==0.0.75
+pandas
+streamlit
+sqlalchemy
+aiofiles
+geopy
+python-dotenv
